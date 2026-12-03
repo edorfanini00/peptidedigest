@@ -23,6 +23,16 @@ export type ArticleCommercialContext =
  * Clinical/cosmetic coverage is not permission to promote a research reagent.
  */
 export const ARTICLE_COMMERCIAL_CONTEXT: Readonly<Record<string, ArticleCommercialContext>> = {
+  "/merck-continuous-n-to-c-peptide-synthesis": {
+    mode: "general-research", compounds: ["glutathione"],
+  },
+  "/brp3-peptide-appetite-pathway-mice": {
+    mode: "informational", reason: "Preclinical appetite and obesity research; a research-material offer would imply weight-loss suitability.",
+    reading: [
+      { url: "/how-body-makes-peptide-hormones-glp1-prohormone-convertases", title: "How protein processing led to the earlier BRP discovery" },
+      { url: "/weight-loss-peptides-how-compounds-differ", title: "How GLP-1, GIP, glucagon and amylin medicines differ" },
+    ],
+  },
   "/how-to-read-peptide-coa": {
     mode: "general-research", compounds: ["glutathione"],
   },

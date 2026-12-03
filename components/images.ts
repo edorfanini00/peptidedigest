@@ -15,6 +15,29 @@ export interface EditorialImage {
 }
 
 export const images = {
+  continuousNcps20261203: {
+  "src": "/images/continuous-n-to-c-synthesis-20261203.webp",
+  "width": 1600,
+  "height": 1067,
+  "alt": "Coiled clear tubing, a steel reactor block, two compact pumps and a round-bottom flask on a sunlit laboratory bench",
+  "caption": "AI-generated editorial illustration, not a photograph of Merck's laboratory or the study apparatus.",
+  "photographer": "The Peptide Digest",
+  "sourceUrl": "https://higgsfield.ai/",
+  "credit": "The Peptide Digest via Higgsfield",
+  "kind": "illustration"
+},
+  brp3Biology20261203: {
+  "src": "/images/brp3-cell-biology-20261203.webp",
+  "width": 1600,
+  "height": 1067,
+  "alt": "Stacked cell culture flasks with pink medium beside an inverted microscope, a glass beaker and a pipette rack in a bright laboratory",
+  "caption": "AI-generated editorial illustration, not a photograph of the Stanford or Copenhagen laboratories or the study.",
+  "photographer": "The Peptide Digest",
+  "sourceUrl": "https://higgsfield.ai/",
+  "credit": "The Peptide Digest via Higgsfield",
+  "kind": "illustration"
+},
+
   survodutideCvot20261117: {
   "src": "/images/survodutide-heart-safety-20261117.webp",
   "width": 1600,

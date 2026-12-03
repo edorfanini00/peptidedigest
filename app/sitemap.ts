@@ -7,6 +7,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
+      url: `${base}/merck-continuous-n-to-c-peptide-synthesis`,
+      lastModified: new Date("2026-12-03T09:00:00-05:00"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
+      url: `${base}/brp3-peptide-appetite-pathway-mice`,
+      lastModified: new Date("2026-12-03T09:00:00-05:00"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
       url: `${base}/survodutide-synchronize-cvot-heart-safety`,
       lastModified: new Date("2026-11-24T09:00:00-05:00"),
       changeFrequency: "weekly",
@@ -551,7 +563,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: base,
-      lastModified: new Date("2026-11-24T09:00:00-05:00"),
+      lastModified: new Date("2026-12-03T09:00:00-05:00"),
       changeFrequency: "daily",
       priority: 1,
     },
