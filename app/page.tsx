@@ -28,7 +28,7 @@ const latestArticles: CardArticle[] = [
   "category": "Peptide manufacturing",
   "title": "Merck's continuous N-to-C peptide synthesis cuts isolation steps",
   "image": "continuousNcps20261203",
-  "date": "December 3, 2026",
+  "date": "December 6, 2026",
   "readTime": "6 min read",
   "excerpt": "Merck's N-to-C peptide synthesis joins repeated couplings without intermediate isolation. What the Nature study made, how it reduces waste, and what scale-up must prove.",
   "imageLabel": "AI-generated editorial illustration, not a photograph of Merck's laboratory or the study apparatus."
@@ -38,7 +38,7 @@ const latestArticles: CardArticle[] = [
   "category": "Peptide discovery",
   "title": "BRP3 peptide opens a separate appetite pathway in mice",
   "image": "brp3Biology20261203",
-  "date": "December 3, 2026",
+  "date": "December 6, 2026",
   "readTime": "5 min read",
   "excerpt": "BRP3 reduced feeding in mice through neurons distinct from semaglutide's pathway. What the Cell study found, how BRP3 differs from BRP, and why the work is preclinical.",
   "imageLabel": "AI-generated editorial illustration, not a photograph of the Stanford or Copenhagen laboratories or the study."

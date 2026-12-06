@@ -4,7 +4,7 @@ export const story: NewsroomStory = {
   "slug": "merck-continuous-n-to-c-peptide-synthesis",
   "title": "Merck's continuous N-to-C peptide synthesis cuts isolation steps",
   "description": "Merck's N-to-C peptide synthesis joins repeated couplings without intermediate isolation. What the Nature study made, how it reduces waste, and what scale-up must prove.",
-  "date": "2026-12-03T09:00:00-05:00",
+  "date": "2026-12-06T13:30:00-05:00",
   "type": "NewsArticle",
   "category": "Peptide manufacturing",
   "image": "continuousNcps20261203",
