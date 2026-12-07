@@ -40,7 +40,7 @@ export const story: NewsroomStory = {
         "Conventional proteomics digests the proteins in a sample, almost always with trypsin in these datasets, and identifies the fragments by mass spectrometry. Searching 3.5 billion spectra against the 7,264 reading frames returned 484 peptides mapping to 183 of them. Manual inspection then trimmed that: 30 of 42 reading frames with two unique supporting peptides survived scrutiny, and only 36 of 141 supported by a single peptide did.[1] Mass measurements alone leave real ambiguities, as our explainer on [identical peptide masses](/leucine-isoleucine-peptide-mass-spectrometry) describes.",
         "Immunopeptidomics takes a different route into the cell. HLA class I molecules sit on the surface of almost all cells carrying short fragments of proteins made inside, which is how the immune system inspects what a cell is building.[5] If a fragment of a microprotein turns up in that display, the molecule was made. In 240 million spectra from such datasets, the consortium found 3,116 peptides mapping to 1,785 of the 7,264 reading frames, or 24.6%, and 94.3% of those peptides came from HLA class I.[1]",
         "Ribosome profiling then backed most of them up. Of 691 inspected profiles, 88.7% validated, with a higher rate for reading frames reported in more than one published study than for those reported once.[1]",
-        "Press accounts of the work, including the Princess Maxima Center's own announcement, describe more than 1,700 new proteins.[2][3] That figure is the 1,785 reading frames detected in immunopeptidomics data, which is not the same as 1,785 new protein-coding genes. The paper itself annotates 121 of these molecules as peptideins and nominates a much smaller group as genes."
+        "Press accounts of the work, including the Princess Maxima Center's own announcement, describe more than 1,700 new proteins.[2][3] That figure is the 1,785 reading frames detected in immunopeptidomics data, which is not the same as 1,785 new protein-coding genes. The paper itself makes 121 initial peptidein annotations and nominates a much smaller group as genes."
       ]
     },
     {
@@ -129,7 +129,7 @@ export const story: NewsroomStory = {
     {
       "id": 6,
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4350682/",
-      "title": "Lee and colleagues, The mitochondrial-derived peptide MOTS-c promotes metabolic homeostasis, Cell Metabolism (2015)"
+      "title": "Lee and colleagues, Cell Metabolism (2015): discovery of MOTS-c, a 16-amino-acid peptide encoded in the mitochondrial 12S rRNA gene (cell and mouse study)"
     },
     {
       "id": 7,
