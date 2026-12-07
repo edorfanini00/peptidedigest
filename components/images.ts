@@ -15,6 +15,28 @@ export interface EditorialImage {
 }
 
 export const images = {
+  antimicrobialBench20261207: {
+  "src": "/images/antimicrobial-peptides-microbiology-bench-20261207.webp",
+  "width": 1600,
+  "height": 1067,
+  "alt": "A row of petri dishes with amber agar, one dotted with small cream colonies, beside a multiwell plate and an upright microscope on a white bench in window light",
+  "caption": "AI-generated editorial illustration of a generic microbiology bench, not the Stanford laboratory or the study's experiments.",
+  "photographer": "The Peptide Digest",
+  "sourceUrl": "https://higgsfield.ai/",
+  "credit": "The Peptide Digest via Higgsfield",
+  "kind": "illustration"
+},
+  peptideinProteomics20261207: {
+  "src": "/images/peptideins-proteomics-bench-20261207.webp",
+  "width": 1600,
+  "height": 1067,
+  "alt": "A white benchtop mass spectrometer with a pull-out tray of capped glass sample vials, beside a rack of clear tubes and a glass beaker on a wooden bench by sunny windows",
+  "caption": "AI-generated editorial illustration of a generic proteomics bench, not a TransCODE Consortium laboratory or its data.",
+  "photographer": "The Peptide Digest",
+  "sourceUrl": "https://higgsfield.ai/",
+  "credit": "The Peptide Digest via Higgsfield",
+  "kind": "illustration"
+},
   continuousNcps20261203: {
   "src": "/images/continuous-n-to-c-synthesis-20261203.webp",
   "width": 1600,

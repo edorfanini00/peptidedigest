@@ -97,9 +97,11 @@ const december6Additions = ["merck-continuous-n-to-c-peptide-synthesis", "brp3-p
 const december6Published = new Date("2026-12-06T13:30:00-05:00").toISOString();
 // Unpublished December 3 newsroom head (d3b8e46); its draft time must not survive the December 6 publication.
 const unpublishedDecember3Draft = new Date("2026-12-03T09:00:00-05:00").toISOString();
-const homepagePublished = december6Published;
+const december7Additions = ["antimicrobial-peptides-fast-slow-killers-biofilms", "what-are-peptideins-microproteins-human-proteome"];
+const december7Published = new Date("2026-12-07T08:25:00-05:00").toISOString();
+const homepagePublished = december7Published;
 const unpublishedNovember11Draft = new Date("2026-11-11T08:19:17-05:00").toISOString();
-const authorizedAdditions = [...additions, ...november10Additions, ...november12Additions, ...november15Additions, ...november16Additions, ...demandAdditions, ...november24Additions, ...december6Additions];
+const authorizedAdditions = [...additions, ...november10Additions, ...november12Additions, ...november15Additions, ...november16Additions, ...demandAdditions, ...november24Additions, ...december6Additions, ...december7Additions];
 
 // Evaluate the real sitemap so the homepage and string-valued dates are covered too.
 const sitemapEntries = async source => {
@@ -128,15 +130,17 @@ const assertSitemapPreserved = (now, before) => {
   for (const path of [...demandAdditions, ...demandRewrites]) assert.equal(now[path], demandPublished, `${path}: substantive November 17 content`);
   for (const path of november24Additions) assert.equal(now[path], november24Published, `${path}: November 24 publication date`);
   for (const path of december6Additions) assert.equal(now[path], december6Published, `${path}: December 6 publication date`);
-  assert.equal(now[""], homepagePublished, "/: homepage December 6 content update");
+  for (const path of december7Additions) assert.equal(now[path], december7Published, `${path}: December 7 publication date`);
+  assert.equal(now[""], homepagePublished, "/: homepage December 7 content update");
   for (const [path, date] of Object.entries(now)) {
-    if (december6Additions.includes(path)) assert.equal(date, december6Published, `${path}: December 6 publication`);
+    if (december7Additions.includes(path)) assert.equal(date, december7Published, `${path}: December 7 publication`);
+    else if (december6Additions.includes(path)) assert.equal(date, december6Published, `${path}: December 6 publication unchanged`);
     else if (november24Additions.includes(path)) assert.equal(date, november24Published, `${path}: November 24 publication unchanged`);
     else if ([...demandAdditions, ...demandRewrites].includes(path)) assert.equal(date, demandPublished, path);
     else if (november16Additions.includes(path)) assert.equal(date, november16Published, `${path}: November 16 publication`);
     else if (november15Additions.includes(path)) assert.equal(date, november15Published, `${path}: November 15 publication unchanged`);
     else if (november12Additions.includes(path)) assert.equal(date, november12Published, `${path}: November 12 publication unchanged`);
-    else if (path === "") assert.equal(date, homepagePublished, "/: December 6 homepage update");
+    else if (path === "") assert.equal(date, homepagePublished, "/: December 7 homepage update");
     else if (november10Additions.includes(path)) assert.equal(date, november10Published, `${path}: November 10 publication unchanged`);
     else if (additions.includes(path)) assert.equal(date, published, `${path}: November 9 publication unchanged`);
     else if (slugs.includes(path)) assert.equal(date, new Date(stories[path].modified ?? corrected).toISOString(), path);
@@ -199,6 +203,13 @@ test("sitemap guard rejects missing routes, unauthorized additions and changed d
     ["December 6 addition left at unpublished December 3 draft time", draft => { draft[december6Additions[0]] = unpublishedDecember3Draft; }],
     ["second December 6 addition left at unpublished December 3 draft time", draft => { draft[december6Additions[1]] = unpublishedDecember3Draft; }],
     ["homepage left at unpublished December 3 draft time", draft => { draft[""] = unpublishedDecember3Draft; }],
+    ["missing December 7 addition", draft => { delete draft[december7Additions[0]]; }],
+    ["missing second December 7 addition", draft => { delete draft[december7Additions[1]]; }],
+    ["changed December 7 addition", draft => { draft[december7Additions[0]] = december6Published; }],
+    ["changed second December 7 addition", draft => { draft[december7Additions[1]] = november24Published; }],
+    ["December 7 addition left at the December 6 publication time", draft => { draft[december7Additions[1]] = december6Published; }],
+    ["homepage left at the December 6 publication time", draft => { draft[""] = december6Published; }],
+    ["unauthorized extra route alongside the December 7 additions", draft => { draft["synthetic-december7-extra-route"] = december7Published; }],
     ["changed correction date", draft => { draft[T1] = published; }],
   ];
   for (const [name, mutate] of cases) {
@@ -541,4 +552,34 @@ test("citation guards reject registry rebinding, unsupported comparisons and est
   const draft = structuredClone(d);
   draft.faqs.find(f => /efficacy estimand/.test(f.q)).a += " It usually produces smaller differences.";
   assert.throws(() => assertCitationCorrections(c, draft), { code: "ERR_ASSERTION" }, "unsupported estimand direction");
+});
+
+test("December 7 additions preserve all 98 previous non-home sitemap blocks byte-for-byte", () => {
+  const mainBase = "7a43f49cb1817e1e6327dece35b213bbbf5ac85f";
+  const before = execFileSync("git", ["show", `${mainBase}:app/sitemap.ts`], { cwd: root, encoding: "utf8" });
+  const now = fs.readFileSync(new URL("app/sitemap.ts", root), "utf8");
+  const blocks = [...before.matchAll(/    \{\n[\s\S]*?    \},/g)].map(([block]) => block).filter(block => !block.includes("url: base,"));
+  assert.equal(blocks.length, 98, "every unchanged non-home route, including December 6");
+  const preserve = source => { for (const block of blocks) assert.ok(source.includes(block), "unchanged sitemap block: " + block.split("\n")[1]); };
+  preserve(now);
+  for (const block of blocks) {
+    assert.throws(() => preserve(now.replace(block, block.replace("priority:", "priority :"))), { code: "ERR_ASSERTION" }, "any historical non-date byte mutation rejected");
+  }
+  for (const slug of december6Additions) {
+    const block = blocks.find(b => b.includes(`/${slug}\``));
+    assert.ok(block, `${slug}: December 6 block present in the base`);
+    assert.throws(() => preserve(now.replace(block, block.replace("2026-12-06T13:30:00-05:00", "2026-12-07T08:25:00-05:00"))), { code: "ERR_ASSERTION" }, "December 6 date churn rejected");
+    for (const file of ["page.tsx", "story.ts"]) {
+      const relative = `app/${slug}/${file}`;
+      assert.deepEqual(fs.readFileSync(new URL(relative, root)), execFileSync("git", ["show", `${mainBase}:${relative}`], { cwd: root }), `${relative}: unchanged December 6 source`);
+    }
+  }
+  for (const slug of december7Additions) {
+    assert.ok(now.includes(`url: \`\${base}/${slug}\`,\n      lastModified: new Date("2026-12-07T08:25:00-05:00"),`), `${slug}: exact December 7 sitemap block`);
+    assert.ok(!now.includes(`url: \`\${base}/${slug}\`,\n      lastModified: new Date("2026-12-06T13:30:00-05:00"),`), `${slug}: no December 6 timestamp on a December 7 route`);
+  }
+  const homeBlock = [...before.matchAll(/    \{\n[\s\S]*?    \},/g)].map(([block]) => block).find(block => block.includes("url: base,"));
+  assert.ok(homeBlock.includes("2026-12-06T13:30:00-05:00"), "base homepage carried the December 6 timestamp");
+  assert.ok(!now.includes(homeBlock), "homepage lastModified advanced to the December 7 content update");
+  assert.ok(now.includes(homeBlock.replace("2026-12-06T13:30:00-05:00", "2026-12-07T08:25:00-05:00")), "homepage block changed only in its date");
 });
