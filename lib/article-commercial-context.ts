@@ -23,6 +23,12 @@ export type ArticleCommercialContext =
  * Clinical/cosmetic coverage is not permission to promote a research reagent.
  */
 export const ARTICLE_COMMERCIAL_CONTEXT: Readonly<Record<string, ArticleCommercialContext>> = {
+  "/antimicrobial-peptides-fast-slow-killers-biofilms": {
+    mode: "general-research", compounds: ["nad"],
+  },
+  "/what-are-peptideins-microproteins-human-proteome": {
+    mode: "compound-research", compounds: ["mots-c"],
+  },
   "/merck-continuous-n-to-c-peptide-synthesis": {
     mode: "general-research", compounds: ["glutathione"],
   },

@@ -24,6 +24,26 @@ interface CardArticle {
 
 const latestArticles: CardArticle[] = [
 {
+  "slug": "antimicrobial-peptides-fast-slow-killers-biofilms",
+  "category": "Antimicrobial research",
+  "title": "Slower antimicrobial peptides reach deeper into biofilms",
+  "image": "antimicrobialBench20261207",
+  "date": "December 7, 2026",
+  "readTime": "7 min read",
+  "excerpt": "Single-cell imaging sorted 14 antimicrobial peptides into two classes. Why the slower class spreads through dense bacteria and stopped biofilm growth.",
+  "imageLabel": "AI-generated editorial illustration of a generic microbiology bench, not the Stanford laboratory or the study's experiments."
+},
+{
+  "slug": "what-are-peptideins-microproteins-human-proteome",
+  "category": "Peptide biology",
+  "title": "What are peptideins? The new category in the human proteome",
+  "image": "peptideinProteomics20261207",
+  "date": "December 7, 2026",
+  "readTime": "8 min read",
+  "excerpt": "Peptideins are molecules with proven translation but unproven function. What the TransCODE Nature study established, how microproteins differ, and what remains open.",
+  "imageLabel": "AI-generated editorial illustration of a generic proteomics bench, not a TransCODE Consortium laboratory or its data."
+},
+{
   "slug": "merck-continuous-n-to-c-peptide-synthesis",
   "category": "Peptide manufacturing",
   "title": "Merck's continuous N-to-C peptide synthesis cuts isolation steps",

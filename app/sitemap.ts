@@ -7,6 +7,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
+      url: `${base}/antimicrobial-peptides-fast-slow-killers-biofilms`,
+      lastModified: new Date("2026-12-07T08:25:00-05:00"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
+      url: `${base}/what-are-peptideins-microproteins-human-proteome`,
+      lastModified: new Date("2026-12-07T08:25:00-05:00"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
       url: `${base}/merck-continuous-n-to-c-peptide-synthesis`,
       lastModified: new Date("2026-12-06T13:30:00-05:00"),
       changeFrequency: "weekly",
@@ -563,7 +575,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: base,
-      lastModified: new Date("2026-12-06T13:30:00-05:00"),
+      lastModified: new Date("2026-12-07T08:25:00-05:00"),
       changeFrequency: "daily",
       priority: 1,
     },
