@@ -23,6 +23,16 @@ export type ArticleCommercialContext =
  * Clinical/cosmetic coverage is not permission to promote a research reagent.
  */
 export const ARTICLE_COMMERCIAL_CONTEXT: Readonly<Record<string, ArticleCommercialContext>> = {
+  "/glp1-drugs-fracture-risk-older-adults-study": {
+    mode: "informational", reason: "Observational study of approved medicines and fracture outcomes; a research-material offer would imply treatment suitability.",
+    reading: [
+      { url: "/eb613-oral-osteoporosis-phase-3-bone-density", title: "How bone density is used to test an osteoporosis peptide" },
+      { url: "/weight-loss-peptides-how-compounds-differ", title: "How GLP-1, GIP, glucagon and amylin medicines differ" },
+    ],
+  },
+  "/what-is-epitalon-research-evidence": {
+    mode: "compound-research", compounds: ["epithalon"],
+  },
   "/antimicrobial-peptides-fast-slow-killers-biofilms": {
     mode: "general-research", compounds: ["nad"],
   },

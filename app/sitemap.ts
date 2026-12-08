@@ -7,6 +7,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
+      url: `${base}/glp1-drugs-fracture-risk-older-adults-study`,
+      lastModified: new Date("2026-12-08T08:10:00-05:00"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
+      url: `${base}/what-is-epitalon-research-evidence`,
+      lastModified: new Date("2026-12-08T08:10:00-05:00"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
       url: `${base}/antimicrobial-peptides-fast-slow-killers-biofilms`,
       lastModified: new Date("2026-12-07T08:25:00-05:00"),
       changeFrequency: "weekly",
@@ -575,7 +587,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: base,
-      lastModified: new Date("2026-12-07T08:25:00-05:00"),
+      lastModified: new Date("2026-12-08T08:10:00-05:00"),
       changeFrequency: "daily",
       priority: 1,
     },
