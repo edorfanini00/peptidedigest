@@ -4,12 +4,12 @@ export const story: NewsroomStory = {
   "slug": "what-is-epitalon-research-evidence",
   "title": "What is epitalon? What the research shows",
   "description": "Epitalon, also spelled epithalon, is a four-amino-acid peptide from a St Petersburg lab. What the lab and human studies found, and what the FDA reviewed.",
-  "date": "2026-12-08T08:10:00-05:00",
+  "date": "2026-12-09T07:50:00-05:00",
   "type": "Article",
   "category": "Peptide research",
   "image": "epitalonCellCulture20261208",
   "notice": "This explainer covers laboratory research and an FDA regulatory review. It is not medical, dosing or human-use guidance. The research described is separate from IQON Labs and its catalog, and pharmacy compounding is a different legal pathway from research materials.",
-  "lead": "Epitalon, also spelled epithalon, is a synthetic peptide of four amino acids: alanine, glutamic acid, aspartic acid and glycine, often abbreviated AEDG. Researchers led by Vladimir Khavinson in St Petersburg, Russia, first made it in the late 1980s, modeling it on a cattle pineal gland extract called epithalamin. Most of the research on it comes from that network, which is why a 2025 study from Brunel University London stands out: it reported that epitalon lengthened telomeres in human cell lines. Human evidence remains small, and the FDA's 2026 review treated epitalon as a possible compounding ingredient, not an approved medicine.[1][2][4]",
+  "lead": "Epitalon, also spelled epithalon, is a synthetic peptide of four amino acids: alanine, glutamic acid, aspartic acid and glycine, often abbreviated AEDG. Researchers led by Vladimir Khavinson in St Petersburg, Russia, developed it, modeling it on a cattle pineal gland extract called epithalamin. Most of the research on it comes from that network, which is why a 2025 study from Brunel University London stands out: it reported that epitalon lengthened telomeres in human cell lines. Human evidence remains small, and the FDA's 2026 review treated epitalon as a possible compounding ingredient, not an approved medicine.[1][2][4]",
   "sections": [
     {
       "title": "What epitalon is, chemically",
@@ -50,7 +50,7 @@ export const story: NewsroomStory = {
       "paragraphs": [
         "The animal studies, most of them from Khavinson's network and close collaborators, gave epitalon intermittently to female mice. They reported no increase in chromosome aberrations in bone marrow cells and fewer spontaneous tumors. The FDA reviewers judged that a fixed dose, female animals only and exposure far shorter than standard two-year studies made these experiments too limited to inform cancer risk. Small primate studies reported changes in melatonin and cortisol rhythms.[1][4]",
         "Human research is thin. The 2026 review describes small studies of circadian and melatonin biomarkers and one older controlled report in retinitis pigmentosa, an inherited eye disease, where randomization was unclear and the comparison was conventional therapy rather than a matched placebo. It also notes that several human reports appear to draw on overlapping groups of participants, so they cannot count as independent confirmations.[4]",
-        "One randomized study enrolled 40 women aged 40 to 50, mostly night-shift health workers whose melatonin output was low for their age, and gave 20 of them an AEDG preparation and 20 a placebo for 20 days. A urine marker of melatonin rose about 1.7-fold in the AEDG group. The study did not measure sleep, did not specify blinding and did not systematically report safety.[1][4] No adequately powered randomized trial has shown that epitalon treats any condition, and pharmacokinetic, dose-ranging and long-term safety data remain inadequate.[4]"
+        "One randomized study enrolled 40 women aged 40 to 50, mostly night-shift health workers whose melatonin output was low for their age, and gave 20 of them an AEDG preparation and 20 a placebo for 20 days. A urine marker of melatonin rose about 1.7-fold in the AEDG group. The study had no validated sleep outcome, did not specify blinding and did not systematically report safety.[1][4] No adequately powered randomized trial has shown that epitalon treats any condition, and pharmacokinetic, dose-ranging and long-term safety data remain inadequate.[4]"
       ]
     },
     {
