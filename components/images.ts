@@ -15,6 +15,28 @@ export interface EditorialImage {
 }
 
 export const images = {
+  glp1FractureStudy20261208: {
+  "src": "/images/glp1-fracture-study-hip-model-20261208.webp",
+  "width": 1600,
+  "height": 1067,
+  "alt": "A simplified teaching model of a hip joint and upper thigh bone standing on a light oak desk beside a steel caliper, a brass magnifying loupe and a stack of cloth notebooks, with a sunlit window and plants behind",
+  "caption": "AI-generated editorial illustration of a generic research office with a teaching model of a hip joint, not the UCLA team, its data or a real patient.",
+  "photographer": "The Peptide Digest",
+  "sourceUrl": "https://higgsfield.ai/",
+  "credit": "The Peptide Digest via Higgsfield",
+  "kind": "illustration"
+},
+  epitalonCellCulture20261208: {
+  "src": "/images/epitalon-cell-culture-lab-20261208.webp",
+  "width": 1600,
+  "height": 1067,
+  "alt": "Five clear cell-culture flasks with pink medium in a row on a white bench beside an inverted microscope holding a multiwell plate, and a rack of blue-capped conical tubes, in a bright lab with windows",
+  "caption": "AI-generated editorial illustration of a generic cell-culture lab, not the Brunel University London laboratory, its cell lines or any St Petersburg institute.",
+  "photographer": "The Peptide Digest",
+  "sourceUrl": "https://higgsfield.ai/",
+  "credit": "The Peptide Digest via Higgsfield",
+  "kind": "illustration"
+},
   antimicrobialBench20261207: {
   "src": "/images/antimicrobial-peptides-microbiology-bench-20261207.webp",
   "width": 1600,

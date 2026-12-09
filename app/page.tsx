@@ -24,6 +24,26 @@ interface CardArticle {
 
 const latestArticles: CardArticle[] = [
 {
+  "slug": "glp1-drugs-fracture-risk-older-adults-study",
+  "category": "Clinical research",
+  "title": "Starting a GLP-1 drug was linked to fewer fractures in adults over 50",
+  "image": "glp1FractureStudy20261208",
+  "date": "December 9, 2026",
+  "readTime": "8 min read",
+  "excerpt": "In 298,441 matched pairs, starting a GLP-1 drug went with a 20% lower two-year fracture hazard. What the stricter checks add and what records cannot show.",
+  "imageLabel": "AI-generated editorial illustration of a generic research office with a teaching model of a hip joint, not the UCLA team, its data or a real patient."
+},
+{
+  "slug": "what-is-epitalon-research-evidence",
+  "category": "Peptide research",
+  "title": "What is epitalon? What the research shows",
+  "image": "epitalonCellCulture20261208",
+  "date": "December 9, 2026",
+  "readTime": "7 min read",
+  "excerpt": "Epitalon, also spelled epithalon, is a four-amino-acid peptide from a St Petersburg lab. What the lab and human studies found, and what the FDA reviewed.",
+  "imageLabel": "AI-generated editorial illustration of a generic cell-culture lab, not the Brunel University London laboratory, its cell lines or any St Petersburg institute."
+},
+{
   "slug": "antimicrobial-peptides-fast-slow-killers-biofilms",
   "category": "Antimicrobial research",
   "title": "Slower antimicrobial peptides reach deeper into biofilms",
