@@ -24,7 +24,7 @@ export const story: NewsroomStory = {
       "id": "telomere-background",
       "paragraphs": [
         "Telomeres are DNA-protein caps at the ends of chromosomes that protect them from damage. They shorten as cells divide, and when they become critically short the cell stops dividing. Telomerase is the enzyme that adds telomere DNA back, and one of its two subunits is a protein called hTERT. Telomerase is absent from mature body cells but reactivated in about 90% of human cancers.[1][2]",
-        "Khavinson's group reported in 2003 that epitalon increased telomerase expression and activity in cultured human fetal lung fibroblasts and lengthened their telomeres. That cell result became the foundation for much of the later interest in the peptide.[1]"
+        "Khavinson's group reported in 2003 that epitalon increased telomerase expression and activity in cultured human fetal lung fibroblasts and lengthened their telomeres.[1]"
       ]
     },
     {
@@ -50,7 +50,7 @@ export const story: NewsroomStory = {
       "paragraphs": [
         "The animal studies, most of them from Khavinson's network and close collaborators, gave epitalon intermittently to female mice. They reported no increase in chromosome aberrations in bone marrow cells and fewer spontaneous tumors. The FDA reviewers judged that a fixed dose, female animals only and exposure far shorter than standard two-year studies made these experiments too limited to inform cancer risk. Small primate studies reported changes in melatonin and cortisol rhythms.[1][4]",
         "Human research is thin. The 2026 review describes small studies of circadian and melatonin biomarkers and one older controlled report in retinitis pigmentosa, an inherited eye disease, where randomization was unclear and the comparison was conventional therapy rather than a matched placebo. It also notes that several human reports appear to draw on overlapping groups of participants, so they cannot count as independent confirmations.[4]",
-        "One randomized study enrolled 40 women aged 40 to 50, mostly night-shift health workers whose melatonin output was low for their age, and gave 20 of them an AEDG preparation and 20 a placebo for 20 days. A urine marker of melatonin rose about 1.7-fold in the AEDG group. The study had no validated sleep outcome, did not specify blinding and did not systematically report safety.[1][4] No adequately powered randomized trial has shown that epitalon treats any condition, and pharmacokinetic, dose-ranging and long-term safety data remain inadequate.[4]"
+        "One study evaluated 75 women aged 40 to 50, mostly night-shift health workers, and randomized the 40 whose melatonin output was low for their age: 20 received an AEDG preparation and 20 a placebo for 20 days. A urine marker of melatonin rose about 1.7-fold in the AEDG group. The study had no validated sleep outcome, did not specify blinding and did not systematically report safety.[1][4] No adequately powered randomized trial has shown that epitalon treats any condition, and pharmacokinetic, dose-ranging and long-term safety data remain inadequate.[4]"
       ]
     },
     {
@@ -58,7 +58,7 @@ export const story: NewsroomStory = {
       "id": "fda-review",
       "paragraphs": [
         "Epitalon reached the FDA through nominations for the list of bulk drug substances that licensed pharmacies may use in compounding under section 503A of federal drug law. The nominations were later withdrawn, and the FDA evaluated the free peptide and its acetate salt on its own initiative for one proposed use, insomnia.[1]",
-        "Staff weighed four criteria: chemical characterization, history of use in compounding, evidence of effectiveness and safety. They found the substance not well characterized, the extent of past compounding unclear, no studies of epitalon in patients with insomnia, no pharmacokinetic data and no clinical studies assessing safety. A search of the FDA's adverse event database through December 2025 found no reports, which the agency notes cannot establish safety on its own. Staff also raised the risk of immune reactions linked to peptide clumping and impurities, and concluded that the balance weighed against listing.[1]",
+        "Staff weighed four criteria: chemical characterization, history of use in compounding, evidence of effectiveness and safety. They found the substance not well characterized, the extent of past compounding unclear, no studies of epitalon in patients with insomnia, no pharmacokinetic data and no clinical studies assessing safety. A search of the FDA's adverse event database through December 8, 2025 found no reports, which the agency notes cannot establish safety on its own. Staff also raised the risk of immune reactions linked to peptide clumping and impurities, and concluded that the balance weighed against listing.[1]",
         "The Pharmacy Compounding Advisory Committee disagreed. On July 24, 2026 it voted 7 to 4, with one abstention, to recommend adding both forms of epitalon to the list.[5][6] The vote is advice to the agency. It is not drug approval and does not itself add anything to the list; formal listing requires notice-and-comment rulemaking.[4][6] Our [report on the July vote](/fda-pcac-peptide-compounding-vote-2026) covers the full meeting."
       ]
     },
@@ -105,7 +105,7 @@ export const story: NewsroomStory = {
     {
       "id": 6,
       "url": "https://www.mcdermottlaw.com/insights/bulk-list-bound-pcac-backs-majority-of-peptides-in-two-day-public-meeting/",
-      "title": "McDermott Will & Emery: summary of the July 2026 PCAC votes"
+      "title": "McDermott Will & Schulte: summary of the July 2026 PCAC votes"
     },
     {
       "id": 7,
