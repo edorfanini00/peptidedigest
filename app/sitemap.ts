@@ -7,6 +7,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
+      url: `${base}/signal-peptide-peptidase-membrane-thinning`,
+      lastModified: new Date("2026-12-10T08:30:00-05:00"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
+      url: `${base}/cis-trans-peptide-bond-proline`,
+      lastModified: new Date("2026-12-10T08:30:00-05:00"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
       url: `${base}/glp1-drugs-fracture-risk-older-adults-study`,
       lastModified: new Date("2026-12-09T07:50:00-05:00"),
       changeFrequency: "weekly",
@@ -587,7 +599,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: base,
-      lastModified: new Date("2026-12-09T07:50:00-05:00"),
+      lastModified: new Date("2026-12-10T08:30:00-05:00"),
       changeFrequency: "daily",
       priority: 1,
     },

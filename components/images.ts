@@ -15,6 +15,28 @@ export interface EditorialImage {
 }
 
 export const images = {
+  sppGrid20261210: {
+  "src": "/images/signal-peptide-peptidase-grid-20261210.webp",
+  "width": 1600,
+  "height": 1067,
+  "alt": "Metal tweezers holding a circular copper-colored mesh grid above a white recessed tray on a sunlit wooden bench",
+  "caption": "AI-generated editorial illustration of electron microscopy grid handling, not the study apparatus or a participating laboratory.",
+  "photographer": "The Peptide Digest",
+  "sourceUrl": "https://higgsfield.ai/",
+  "credit": "The Peptide Digest via Higgsfield",
+  "kind": "illustration"
+},
+  prolineNmr20261210: {
+  "src": "/images/proline-sample-tubes-20261210.webp",
+  "width": 1600,
+  "height": 1067,
+  "alt": "Six slender clear glass tubes with blue caps standing in a white rack on a sunlit laboratory bench",
+  "caption": "AI-generated editorial illustration of laboratory sample tubes, a contextual image for NMR research, not the samples or equipment used in the cited studies.",
+  "photographer": "The Peptide Digest",
+  "sourceUrl": "https://higgsfield.ai/",
+  "credit": "The Peptide Digest via Higgsfield",
+  "kind": "illustration"
+},
   glp1FractureStudy20261208: {
   "src": "/images/glp1-fracture-study-hip-model-20261208.webp",
   "width": 1600,
