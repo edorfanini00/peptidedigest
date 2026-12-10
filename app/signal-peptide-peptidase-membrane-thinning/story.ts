@@ -35,7 +35,7 @@ export const story: NewsroomStory = {
       "id": "latch-and-cutting",
       "paragraphs": [
         "To see a target in place, the researchers used an inactive SPP variant and a signal peptide from HIV gp160, a viral envelope protein precursor. A small latch region shifted as the signal peptide engaged the enzyme. The target tilted, partly unwound from its helix and formed an extended segment called a beta strand near the catalytic site.[1]",
-        "One mutation separated binding from cutting. Replacing the amino acid leucine at position 86 with alanine, the L86A change, left SPP able to bind the signal peptide but unable to process it in the cell assay. It also impaired degradation of an engineered CYP51A1 membrane fragment whose clearance depends on SPP cleavage.[1]",
+        "One mutation separated binding from cutting. Replacing the amino acid leucine at position 86 with alanine, the L86A change, left SPP able to bind the signal peptide but unable to process it in engineered HEK293 human cells. It also impaired degradation of an engineered CYP51A1 membrane fragment whose clearance depends on SPP cleavage.[1]",
         "This target, or substrate, could reach SPP without being cut. The latch therefore does more than participate in binding: it helps position the chain for cleavage. The mutation connects a movement seen in the structures with a loss of enzyme function.[1]"
       ]
     },
@@ -48,12 +48,11 @@ export const story: NewsroomStory = {
       ]
     },
     {
-      "title": "What the experiments connect",
+      "title": "From model fragments to natural protein ends",
       "id": "experimental-context",
       "paragraphs": [
-        "The study links structures and simulations with experiments in engineered HEK293 human cells. Tests of the gp160 signal peptide and a CYP51A1 membrane fragment asked whether changes to SPP altered processing. Together, these observations connect the shape of the enzyme with activity in specific laboratory models.[1]",
         "The peer-reviewed accepted manuscript appeared on December 8, 2026. The work received support from ALSAC, the NIH intramural research program and the Wellcome Trust, and the authors declared no competing interests. St. Jude, a participating institution, also described the findings that day.[1][3]",
-        "These experiments connect two decisions in protein processing: whether a membrane fragment can enter SPP and whether it reaches a position where SPP can cut it. The L86A mutant shows why those decisions cannot be collapsed into binding alone. Studying additional natural targets can now test how membrane shape and the latch work together across different protein ends.[1]"
+        "The structures predict that a protein end must fit a particular path through SPP. Testing natural substrates with folded domains and different connecting segments would show where that physical filter holds and where flexibility changes access. This would extend the explanation from the captured signal peptide to the wider range of protein ends that SPP encounters.[1]"
       ]
     }
   ],

@@ -63,6 +63,7 @@ export const story: NewsroomStory = {
       "paragraphs": [
         "When a study reports cis and trans forms, first identify the bond and sequence. Then distinguish a population measurement from a switching rate and ask what larger structure was present. A short peptide, a pressure-unfolded protein and a tethered enzyme complex answer different versions of the question.[1][2][3]",
         "The underlying evidence spans a 2023 chemistry review and experiments published in 2024 and 2025. The review received NIH funding and declared no conflicts of interest. The ubiquitin study received NIDDK intramural support and declared no competing financial interests or personal relationships.[1][2]",
+        "The Pin1 work received NIDDK research grants, with NIH, NSF and Vanderbilt support for NMR instrumentation. Its authors declared no competing interest.[3]",
         "The bond before proline is a small part of a chain, yet its geometry can affect the progress of an entire fold. Ubiquitin shows that the fold can influence the switch in return; Pin1 shows how an enzyme can reach that switch from a separate docking site. Measuring geometry, populations and rates together makes those relationships visible. Our guide to [peptide NMR measurements](/peptide-nmr-structure-spectra-ensembles) explains how spectra distinguish molecular states.[1][2][3]"
       ]
     }
@@ -92,8 +93,8 @@ export const story: NewsroomStory = {
     },
     {
       "id": 3,
-      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC12130881/unicode",
-      "title": "A tethering mechanism underlies Pin1-catalyzed proline cis–trans isomerization at a noncanonical site (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12130881/",
+      "title": "Christopher C. Williams et al., A tethering mechanism underlies Pin1-catalyzed proline cis–trans isomerization at a noncanonical site (2025)",
       "doi": "10.1073/pnas.2414606122"
     }
   ]
