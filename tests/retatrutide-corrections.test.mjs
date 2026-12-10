@@ -101,9 +101,11 @@ const december7Additions = ["antimicrobial-peptides-fast-slow-killers-biofilms",
 const december7Published = new Date("2026-12-07T08:25:00-05:00").toISOString();
 const december9Additions = ["glp1-drugs-fracture-risk-older-adults-study", "what-is-epitalon-research-evidence"];
 const december9Published = new Date("2026-12-09T07:50:00-05:00").toISOString();
-const homepagePublished = december9Published;
+const december10Additions = ["signal-peptide-peptidase-membrane-thinning", "cis-trans-peptide-bond-proline"];
+const december10Published = new Date("2026-12-10T08:30:00-05:00").toISOString();
+const homepagePublished = december10Published;
 const unpublishedNovember11Draft = new Date("2026-11-11T08:19:17-05:00").toISOString();
-const authorizedAdditions = [...additions, ...november10Additions, ...november12Additions, ...november15Additions, ...november16Additions, ...demandAdditions, ...november24Additions, ...december6Additions, ...december7Additions, ...december9Additions];
+const authorizedAdditions = [...additions, ...november10Additions, ...november12Additions, ...november15Additions, ...november16Additions, ...demandAdditions, ...november24Additions, ...december6Additions, ...december7Additions, ...december9Additions, ...december10Additions];
 
 // Evaluate the real sitemap so the homepage and string-valued dates are covered too.
 const sitemapEntries = async source => {
@@ -134,9 +136,11 @@ const assertSitemapPreserved = (now, before) => {
   for (const path of december6Additions) assert.equal(now[path], december6Published, `${path}: December 6 publication date`);
   for (const path of december7Additions) assert.equal(now[path], december7Published, `${path}: December 7 publication date`);
   for (const path of december9Additions) assert.equal(now[path], december9Published, `${path}: December 9 publication date`);
-  assert.equal(now[""], homepagePublished, "/: homepage December 9 content update");
+  for (const path of december10Additions) assert.equal(now[path], december10Published, `${path}: December 10 publication date`);
+  assert.equal(now[""], homepagePublished, "/: homepage December 10 content update");
   for (const [path, date] of Object.entries(now)) {
-    if (december9Additions.includes(path)) assert.equal(date, december9Published, `${path}: December 9 publication`);
+    if (december10Additions.includes(path)) assert.equal(date, december10Published, `${path}: December 10 publication`);
+    else if (december9Additions.includes(path)) assert.equal(date, december9Published, `${path}: December 9 publication`);
     else if (december7Additions.includes(path)) assert.equal(date, december7Published, `${path}: December 7 publication unchanged`);
     else if (december6Additions.includes(path)) assert.equal(date, december6Published, `${path}: December 6 publication unchanged`);
     else if (november24Additions.includes(path)) assert.equal(date, november24Published, `${path}: November 24 publication unchanged`);
@@ -144,7 +148,7 @@ const assertSitemapPreserved = (now, before) => {
     else if (november16Additions.includes(path)) assert.equal(date, november16Published, `${path}: November 16 publication`);
     else if (november15Additions.includes(path)) assert.equal(date, november15Published, `${path}: November 15 publication unchanged`);
     else if (november12Additions.includes(path)) assert.equal(date, november12Published, `${path}: November 12 publication unchanged`);
-    else if (path === "") assert.equal(date, homepagePublished, "/: December 9 homepage update");
+    else if (path === "") assert.equal(date, homepagePublished, "/: December 10 homepage update");
     else if (november10Additions.includes(path)) assert.equal(date, november10Published, `${path}: November 10 publication unchanged`);
     else if (additions.includes(path)) assert.equal(date, published, `${path}: November 9 publication unchanged`);
     else if (slugs.includes(path)) assert.equal(date, new Date(stories[path].modified ?? corrected).toISOString(), path);
@@ -162,6 +166,11 @@ test("sitemap guard rejects missing routes, unauthorized additions and changed d
   const { now, before } = await sitemapSnapshots();
   assertSitemapPreserved(now, before);
   const cases = [
+    ["missing first December 10 addition", draft => { delete draft[december10Additions[0]]; }],
+    ["missing second December 10 addition", draft => { delete draft[december10Additions[1]]; }],
+    ["wrong December 10 date", draft => { draft[december10Additions[0]] = december9Published; }],
+    ["wrong second December 10 date", draft => { draft[december10Additions[1]] = december9Published; }],
+    ["homepage left at December 9", draft => { draft[""] = december9Published; }],
     ["missing historical route", draft => { delete draft["what-is-amylin-amylin-analogs-vs-glp-1"]; }],
     ["changed historical date", draft => { draft["what-is-amylin-amylin-analogs-vs-glp-1"] = published; }],
     ["changed historical string date", draft => { draft["how-to-read-peptide-coa"] = published; }],
@@ -595,7 +604,7 @@ test("December 7 additions preserve all 98 previous non-home sitemap blocks byte
   const homeBlock = [...before.matchAll(/    \{\n[\s\S]*?    \},/g)].map(([block]) => block).find(block => block.includes("url: base,"));
   assert.ok(homeBlock.includes("2026-12-06T13:30:00-05:00"), "base homepage carried the December 6 timestamp");
   assert.ok(!now.includes(homeBlock), "homepage lastModified advanced past the December 6 timestamp");
-  assert.ok(now.includes(homeBlock.replace("2026-12-06T13:30:00-05:00", "2026-12-09T07:50:00-05:00")), "homepage block changed only in its date (now the December 9 content update)");
+  assert.ok(now.includes(homeBlock.replace("2026-12-06T13:30:00-05:00", "2026-12-10T08:30:00-05:00")), "homepage block changed only in its date (now the December 10 content update)");
 });
 
 test("December 9 additions preserve all 100 previous non-home sitemap blocks byte-for-byte", () => {
@@ -625,5 +634,25 @@ test("December 9 additions preserve all 100 previous non-home sitemap blocks byt
   const homeBlock = [...before.matchAll(/    \{\n[\s\S]*?    \},/g)].map(([block]) => block).find(block => block.includes("url: base,"));
   assert.ok(homeBlock.includes("2026-12-07T08:25:00-05:00"), "base homepage carried the December 7 timestamp");
   assert.ok(!now.includes(homeBlock), "homepage left at the December 7 timestamp is rejected");
-  assert.ok(now.includes(homeBlock.replace("2026-12-07T08:25:00-05:00", "2026-12-09T07:50:00-05:00")), "homepage block changed only in its date");
+  assert.ok(now.includes(homeBlock.replace("2026-12-07T08:25:00-05:00", "2026-12-10T08:30:00-05:00")), "homepage block changed only in its date");
+});
+
+
+test("December 10 additions preserve all 102 previous non-home sitemap blocks byte-for-byte", () => {
+  const mainBase = "d0c4e4f846a7e2c32368f20bf893c645dc8828eb";
+  const before = execFileSync("git", ["show", `${mainBase}:app/sitemap.ts`], { cwd: root, encoding: "utf8" });
+  const now = fs.readFileSync(new URL("app/sitemap.ts", root), "utf8");
+  const blocks = [...before.matchAll(/    \{\n[\s\S]*?    \},/g)].map(([block]) => block).filter(block => !block.includes("url: base,"));
+  assert.equal(blocks.length, 102);
+  const preserve = source => { for (const block of blocks) assert.ok(source.includes(block), "unchanged sitemap block: " + block.split("\n")[1]); };
+  preserve(now);
+  for (const block of blocks) {
+    assert.throws(() => preserve(now.replace(block, block.replace("priority:", "priority :"))), { code: "ERR_ASSERTION" });
+    const date = block.match(/lastModified: new Date\("([^"]+)"\)/)?.[1];
+    if (date) assert.throws(() => preserve(now.replace(block, block.replace(date, "2026-12-10T08:30:00-05:00"))), { code: "ERR_ASSERTION" });
+  }
+  for (const slug of december9Additions) for (const file of ["page.tsx", "story.ts"]) {
+    const relative = `app/${slug}/${file}`;
+    assert.deepEqual(fs.readFileSync(new URL(relative, root)), execFileSync("git", ["show", `${mainBase}:${relative}`], { cwd: root }));
+  }
 });

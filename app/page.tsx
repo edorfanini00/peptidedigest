@@ -24,6 +24,26 @@ interface CardArticle {
 
 const latestArticles: CardArticle[] = [
 {
+  "slug": "signal-peptide-peptidase-membrane-thinning",
+  "category": "Structural biology",
+  "title": "How signal peptide peptidase reshapes a membrane to select its targets",
+  "image": "sppGrid20261210",
+  "date": "December 10, 2026",
+  "readTime": "5 min read",
+  "excerpt": "Signal peptidase makes the first cut. New human SPP structures show how membrane thinning and a moving latch position the remaining signal peptide for cleavage.",
+  "imageLabel": "AI-generated editorial illustration of electron microscopy grid handling, not the study apparatus or a participating laboratory."
+},
+{
+  "slug": "cis-trans-peptide-bond-proline",
+  "category": "Peptide chemistry",
+  "title": "Cis vs trans peptide bonds: why proline changes the balance",
+  "image": "prolineNmr20261210",
+  "date": "December 10, 2026",
+  "readTime": "6 min read",
+  "excerpt": "Most peptide bonds favor trans geometry. Proline makes cis more competitive at the bond before it, with consequences for protein folding and switching rates.",
+  "imageLabel": "AI-generated editorial illustration of laboratory sample tubes, a contextual image for NMR research, not the samples or equipment used in the cited studies."
+},
+{
   "slug": "glp1-drugs-fracture-risk-older-adults-study",
   "category": "Clinical research",
   "title": "Starting a GLP-1 drug was linked to fewer fractures in adults over 50",

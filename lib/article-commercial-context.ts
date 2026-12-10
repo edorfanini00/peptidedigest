@@ -23,6 +23,20 @@ export type ArticleCommercialContext =
  * Clinical/cosmetic coverage is not permission to promote a research reagent.
  */
 export const ARTICLE_COMMERCIAL_CONTEXT: Readonly<Record<string, ArticleCommercialContext>> = {
+  "/signal-peptide-peptidase-membrane-thinning": {
+    mode: "informational", reason: "Molecular mechanism coverage of SPP has no corresponding approved research asset; unrelated products would imply a scientific connection.",
+    reading: [
+      { url: "/what-are-peptides", title: "What peptide bonds connect" },
+      { url: "/how-body-makes-peptide-hormones-glp1-prohormone-convertases", title: "How other processing enzymes release peptide hormones" },
+    ],
+  },
+  "/cis-trans-peptide-bond-proline": {
+    mode: "informational", reason: "Peptide bond geometry and proline isomerization have no corresponding approved research asset; mentioning proline does not establish product relevance.",
+    reading: [
+      { url: "/d-vs-l-amino-acids-peptide-signaling", title: "How D and L amino acids differ" },
+      { url: "/peptide-nmr-structure-spectra-ensembles", title: "What peptide NMR can reveal" },
+    ],
+  },
   "/glp1-drugs-fracture-risk-older-adults-study": {
     mode: "informational", reason: "Observational study of approved medicines and fracture outcomes; a research-material offer would imply treatment suitability.",
     reading: [
