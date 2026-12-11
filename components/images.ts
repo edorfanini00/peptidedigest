@@ -15,6 +15,28 @@ export interface EditorialImage {
 }
 
 export const images = {
+  ionCloudGel20261211: {
+  "src": "/images/ion-cloud-gel-vial-20261211.webp",
+  "width": 1600,
+  "height": 1067,
+  "alt": "A tilted clear glass vial holding translucent gel rests against a shallow glass dish of gel on a pale laboratory bench, with empty beakers, flasks and potted plants blurred behind",
+  "caption": "AI-generated editorial illustration of a laboratory gel sample, not the Northwestern material, laboratory or experiments.",
+  "photographer": "The Peptide Digest",
+  "sourceUrl": "https://higgsfield.ai/",
+  "credit": "The Peptide Digest via Higgsfield",
+  "kind": "illustration"
+},
+  oralPeptideDissolution20261211: {
+  "src": "/images/dissolution-test-bath-20261211.webp",
+  "width": 1600,
+  "height": 1067,
+  "alt": "Four round glass vessels of pale amber liquid sit in a clear water bath on a wooden lab bench, each stirred by a steel shaft lowered from a white instrument head, with empty glass flasks and a sunny window behind",
+  "caption": "AI-generated editorial illustration of a dissolution testing apparatus, not a photograph of a specific laboratory or medicine.",
+  "photographer": "The Peptide Digest",
+  "sourceUrl": "https://higgsfield.ai/",
+  "credit": "The Peptide Digest via Higgsfield",
+  "kind": "illustration"
+},
   sppGrid20261210: {
   "src": "/images/signal-peptide-peptidase-grid-20261210.webp",
   "width": 1600,

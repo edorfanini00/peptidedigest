@@ -24,6 +24,26 @@ interface CardArticle {
 
 const latestArticles: CardArticle[] = [
 {
+  "slug": "ion-cloud-peptide-nanofibers-neuron-growth",
+  "category": "Materials science",
+  "title": "Peptide nanofibers with dense ion clouds boosted neurons in cells, slices and mice",
+  "image": "ionCloudGel20261211",
+  "date": "December 11, 2026",
+  "readTime": "6 min read",
+  "excerpt": "Northwestern scientists gave self-assembling peptide fibers an extreme charge, so they hold a cloud of sodium or potassium ions. Neurons grew and fired more, and injured mice improved.",
+  "imageLabel": "AI-generated editorial illustration of a laboratory gel sample, not the Northwestern material, laboratory or experiments."
+},
+{
+  "slug": "why-peptide-drugs-injected-not-oral",
+  "category": "Research explained",
+  "title": "Why most peptide drugs are injected, and how a few work as pills",
+  "image": "oralPeptideDissolution20261211",
+  "date": "December 11, 2026",
+  "readTime": "7 min read",
+  "excerpt": "Digestive enzymes and the gut wall stop most swallowed peptides, so most peptide medicines are injected. How oral semaglutide and other exceptions get through.",
+  "imageLabel": "AI-generated editorial illustration of a dissolution testing apparatus, not a photograph of a specific laboratory or medicine."
+},
+{
   "slug": "signal-peptide-peptidase-membrane-thinning",
   "category": "Structural biology",
   "title": "How signal peptide peptidase reshapes a membrane to select its targets",
