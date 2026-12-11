@@ -23,6 +23,21 @@ export type ArticleCommercialContext =
  * Clinical/cosmetic coverage is not permission to promote a research reagent.
  */
 export const ARTICLE_COMMERCIAL_CONTEXT: Readonly<Record<string, ArticleCommercialContext>> = {
+  "/ion-cloud-peptide-nanofibers-neuron-growth": {
+    mode: "informational", reason: "Preclinical materials and spinal cord injury research has no corresponding approved research asset; a product offer would imply a treatment or a scientific connection that does not exist.",
+    reading: [
+      { url: "/peptide-self-assembly-honeycomb-water-channels", title: "How short peptides self-assemble into fibers and gels" },
+      { url: "/what-are-peptides", title: "Peptide structure and laboratory synthesis" },
+    ],
+  },
+  "/why-peptide-drugs-injected-not-oral": {
+    mode: "informational", reason: "Explains why approved peptide medicines are injected or formulated as pills; a research-material offer would imply human use or route suitability.",
+    reading: [
+      { url: "/is-orforglipron-a-peptide-glp1-pill-attain-osa", title: "How a nonpeptide GLP-1 pill differs from oral semaglutide" },
+      { url: "/cyclic-peptides-stability-cell-permeability", title: "Why a peptide ring can resist enzymes but not enter cells" },
+      { url: "/asc36o-oral-amylin-phase-1-human-absorption", title: "Why human absorption data matter for an oral amylin peptide" },
+    ],
+  },
   "/signal-peptide-peptidase-membrane-thinning": {
     mode: "informational", reason: "Molecular mechanism coverage of SPP has no corresponding approved research asset; unrelated products would imply a scientific connection.",
     reading: [

@@ -742,3 +742,12 @@ Parent-generated with Higgsfield Nano Banana Pro. Requested 3:2 at 2k; downloade
 - `proline-sample-tubes-20261210.webp`: AI-generated editorial illustration of laboratory sample tubes, a contextual image for NMR research, not the samples or equipment used in the cited studies. Original SHA256 `f87e3a32eaecce50a4b80ee46187a55d69741fb2d75017d248930777dd549edf`; derivative SHA256 `3d5b7254ed7e0bf406f9dd1d76b6f7e4cdef9acf2c4b90808305b8eddf0ff156`.
 
 Generation receipts: A `14ccbae9-e01f-46a2-88b3-e1d388379367`; selected B2 `3c0239d6-c487-4c63-b24d-89374cfba303`. Original B `e0acf3f2-9068-4c81-8b97-b3db10cc57a7` was rejected and is not used. Parent retains prompts, receipts and visual review in the December 10 run media directory.
+
+## December 11, 2026 newsroom illustrations
+
+Parent-generated with Higgsfield Nano Banana Pro (AI-generated with Higgsfield Nano Banana Pro). Requested 3:2 at 2k; downloaded originals are 2528 × 1696 pixels. Served files are centered, slightly cropped 1600 × 1067 WebP derivatives, not native 2K files. No actual laboratory, material, experiment or medicine is depicted.
+
+- `ion-cloud-gel-vial-20261211.webp`: AI-generated editorial illustration of a laboratory gel sample, not the Northwestern material, laboratory or experiments. Original SHA256 `6b2c4e2031a25d7923751fd625a4361c2bd546eb8a9ade5ddd11245ded1061f5`; derivative SHA256 `33dcc20524b5a0815ff2ea6d41c17c200e081d6823bee80e1f17d2cfd202001d`.
+- `dissolution-test-bath-20261211.webp`: AI-generated editorial illustration of a dissolution testing apparatus, not a photograph of a specific laboratory or medicine. Original SHA256 `aee2dfce75c946a46d5b34fdccec391d804aac49ba1e037b1cfaf90ded9d7ce4`; derivative SHA256 `b25a768b502f6d4916a1bd7e582a0dcc0e94d1ea65b988c1bbb85b27c252b9a0`.
+
+Generation receipts: selected A3 `57cd95d6-b2ad-4f63-b79a-8ffb34d1a4ea`; selected B2 `b4f8ecb3-46a6-4e15-a1ea-afbe9fff0ae8`. A2 was rejected in the parent visual review (pseudo-text on a microscope objective) and is not used; earlier jobs A and B ended as provider safety false positives and were refunded. Parent retains prompts, receipts and visual review in the December 11 run media directory.

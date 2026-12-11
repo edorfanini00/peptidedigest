@@ -7,6 +7,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
+      url: `${base}/ion-cloud-peptide-nanofibers-neuron-growth`,
+      lastModified: new Date("2026-12-11T08:40:00-05:00"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
+      url: `${base}/why-peptide-drugs-injected-not-oral`,
+      lastModified: new Date("2026-12-11T08:40:00-05:00"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
       url: `${base}/signal-peptide-peptidase-membrane-thinning`,
       lastModified: new Date("2026-12-10T08:30:00-05:00"),
       changeFrequency: "weekly",
@@ -599,7 +611,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: base,
-      lastModified: new Date("2026-12-10T08:30:00-05:00"),
+      lastModified: new Date("2026-12-11T08:40:00-05:00"),
       changeFrequency: "daily",
       priority: 1,
     },
