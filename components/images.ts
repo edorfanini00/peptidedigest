@@ -15,6 +15,28 @@ export interface EditorialImage {
 }
 
 export const images = {
+  winnowAnalysis20261212: {
+  "src": "/images/winnow-analytical-instrument-20261212.webp",
+  "width": 1600,
+  "height": 1067,
+  "alt": "An analytical instrument with a tray of small vials stands beside a dark computer monitor on a sunlit laboratory bench",
+  "caption": "AI-generated editorial illustration of generic analytical equipment for a mass spectrometry article, not the Winnow laboratory or study equipment.",
+  "photographer": "The Peptide Digest",
+  "sourceUrl": "https://higgsfield.ai/",
+  "credit": "The Peptide Digest via Higgsfield",
+  "kind": "illustration"
+},
+  peptideUv20261212: {
+  "src": "/images/peptide-uv-spectrophotometer-20261212.webp",
+  "width": 1600,
+  "height": 1067,
+  "alt": "A white spectrophotometer with a dark display sits beside two clear rectangular cuvettes, one in a black holder, on a wooden laboratory bench",
+  "caption": "AI-generated editorial illustration of a spectrophotometer and quartz-style cuvettes, not study equipment or a measurement result.",
+  "photographer": "The Peptide Digest",
+  "sourceUrl": "https://higgsfield.ai/",
+  "credit": "The Peptide Digest via Higgsfield",
+  "kind": "illustration"
+},
   ionCloudGel20261211: {
   "src": "/images/ion-cloud-gel-vial-20261211.webp",
   "width": 1600,

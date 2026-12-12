@@ -751,3 +751,12 @@ Parent-generated with Higgsfield Nano Banana Pro (AI-generated with Higgsfield N
 - `dissolution-test-bath-20261211.webp`: AI-generated editorial illustration of a dissolution testing apparatus, not a photograph of a specific laboratory or medicine. Original SHA256 `aee2dfce75c946a46d5b34fdccec391d804aac49ba1e037b1cfaf90ded9d7ce4`; derivative SHA256 `b25a768b502f6d4916a1bd7e582a0dcc0e94d1ea65b988c1bbb85b27c252b9a0`.
 
 Generation receipts: selected A3 `57cd95d6-b2ad-4f63-b79a-8ffb34d1a4ea`; selected B2 `b4f8ecb3-46a6-4e15-a1ea-afbe9fff0ae8`. A2 was rejected in the parent visual review (pseudo-text on a microscope objective) and is not used; earlier jobs A and B ended as provider safety false positives and were refunded. Parent retains prompts, receipts and visual review in the December 11 run media directory.
+
+## December 12, 2026
+
+Two distinct AI-generated editorial illustrations supplied by the parent newsroom run via Higgsfield nano_banana_pro (3:2, requested 2k). Each job quoted and charged 2 credits; total 4, no writer generation. Neither image depicts study equipment or results.
+
+- /images/winnow-analytical-instrument-20261212.webp: AI-generated editorial illustration of generic analytical equipment for a mass spectrometry article, not the Winnow laboratory or study equipment. Job b98adb2c-2d25-4707-a467-6382f76ebf4d. Original 2528x1696, SHA256 fdfdd9f720e3e84eb71e2438c39998c907b9becfbca070945ecb581bb1fae8bb. Derivative 1600x1067, SHA256 6029d52ddebdb3f68ba29d429d61c209effb0e40299d9ceabc2ec882d8819ec1.
+- /images/peptide-uv-spectrophotometer-20261212.webp: AI-generated editorial illustration of a spectrophotometer and quartz-style cuvettes, not study equipment or a measurement result. Job 986af100-432b-41b3-b8c6-d6ebadabb06c. Original 2528x1696, SHA256 6ca9205f8fff631d955d73bdf451c102ca37f08dbe880c39111d2dd0206a2d65. Derivative 1600x1067, SHA256 24f01d65fc2d0d4df33aa1c00f14d3cc3dde97438ef21b07d99982775e675508.
+
+Receipts and visual approvals: /Users/edorfanini/.hermes/workspace/peptide-digest-newsroom/2026-12-12/run-0800/media/. Optimization and original-pixel observations: writer/media/derivatives.json in that run. Homepage cards use crops of their respective article image.

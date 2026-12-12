@@ -7,6 +7,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
+      url: `${base}/winnow-peptide-sequencing-confidence-false-discovery`,
+      lastModified: new Date("2026-12-12T08:33:00-05:00"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
+      url: `${base}/peptide-concentration-a280-a205-uv-absorbance`,
+      lastModified: new Date("2026-12-12T08:33:00-05:00"),
+      changeFrequency: "weekly",
+      priority: 0.85,
+    },
+    {
       url: `${base}/ion-cloud-peptide-nanofibers-neuron-growth`,
       lastModified: new Date("2026-12-11T08:40:00-05:00"),
       changeFrequency: "weekly",
@@ -611,7 +623,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: base,
-      lastModified: new Date("2026-12-11T08:40:00-05:00"),
+      lastModified: new Date("2026-12-12T08:33:00-05:00"),
       changeFrequency: "daily",
       priority: 1,
     },

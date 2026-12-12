@@ -23,6 +23,16 @@ export type ArticleCommercialContext =
  * Clinical/cosmetic coverage is not permission to promote a research reagent.
  */
 export const ARTICLE_COMMERCIAL_CONTEXT: Readonly<Record<string, ArticleCommercialContext>> = {
+  "/winnow-peptide-sequencing-confidence-false-discovery": {
+    mode: "informational", reason: "Approved informational exception: the sequencing software study has no legitimately relevant approved research asset.",
+    reading: [
+      { url: "/leucine-isoleucine-peptide-mass-spectrometry", title: "Why leucine and isoleucine are difficult to distinguish by mass" },
+      { url: "/rapid-peptide-mapping-antibodies-direct-infusion", title: "What rapid peptide mapping can show about an antibody" },
+    ],
+  },
+  "/peptide-concentration-a280-a205-uv-absorbance": {
+    mode: "general-research", compounds: ["glutathione"],
+  },
   "/ion-cloud-peptide-nanofibers-neuron-growth": {
     mode: "informational", reason: "Preclinical materials and spinal cord injury research has no corresponding approved research asset; a product offer would imply a treatment or a scientific connection that does not exist.",
     reading: [

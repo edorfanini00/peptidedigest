@@ -24,6 +24,26 @@ interface CardArticle {
 
 const latestArticles: CardArticle[] = [
 {
+  "slug": "winnow-peptide-sequencing-confidence-false-discovery",
+  "category": "Proteomics",
+  "title": "Winnow gives peptide sequencing scores a clearer meaning",
+  "image": "winnowAnalysis20261212",
+  "date": "December 12, 2026",
+  "readTime": "7 min read",
+  "excerpt": "Winnow calibrates peptide sequencing scores so researchers can estimate errors in the matches they keep. The new paper shows gains and tests where those estimates become less reliable.",
+  "imageLabel": "AI-generated editorial illustration of generic analytical equipment for a mass spectrometry article, not the Winnow laboratory or study equipment."
+},
+{
+  "slug": "peptide-concentration-a280-a205-uv-absorbance",
+  "category": "Laboratory methods",
+  "title": "A280 or A205? How peptide structure guides a concentration measurement",
+  "image": "peptideUv20261212",
+  "date": "December 12, 2026",
+  "readTime": "7 min read",
+  "excerpt": "A weak A280 signal can reflect the amino acids in a peptide. A205 offers another way to measure concentration, with the sequence, buffer and conversion model shaping the result.",
+  "imageLabel": "AI-generated editorial illustration of a spectrophotometer and quartz-style cuvettes, not study equipment or a measurement result."
+},
+{
   "slug": "ion-cloud-peptide-nanofibers-neuron-growth",
   "category": "Materials science",
   "title": "Peptide nanofibers with dense ion clouds boosted neurons in cells, slices and mice",
