@@ -51,7 +51,7 @@ export const story: NewsroomStory = {
       "id": "matrix-and-instrument",
       "paragraphs": [
         "At 205 nanometers, buffers and other components can absorb enough light to obscure the peptide. A matched blank accounts for the background from those components, but it cannot make a very small sample-minus-blank difference precise when measurement error is comparable to that difference. The sample and blank must also lie within the instrument’s useful absorbance range.[4][6]",
-        "A Thermo Scientific application note describes several A205 calculations, including a fixed mass-based conversion and a method using the A205/A280 ratio. It also describes using a sequence-specific coefficient. These can return different concentrations from the same absorbance because they make different assumptions about the molecule. The note is manufacturer guidance about the measurement method.[6]",
+        "A Thermo Scientific application note describes several A205 calculations, including a fixed mass-based conversion and a method using the A280/A205 ratio. It also describes using a sequence-specific coefficient. These can return different concentrations from the same absorbance because they make different assumptions about the molecule. The note is manufacturer guidance about the measurement method.[6]",
         "Deep-ultraviolet measurements also depend on instrument performance, including stray light and the usable measurement range. Choosing a shorter wavelength therefore involves more than finding a larger number on the display. The background and the conversion model have to remain appropriate for that measurement.[4][6]"
       ]
     },
